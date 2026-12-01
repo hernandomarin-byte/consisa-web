@@ -23,7 +23,7 @@ export default function Hero() {
       <div className="absolute inset-0 hero-pattern" />
       <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#E8401C]/10 blur-3xl pointer-events-none" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-24 w-full">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-36 sm:pt-40 pb-24 w-full">
         <div className="max-w-4xl">
           <div className={`inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 mb-8 transition-all duration-700 ${show}`}>
             <span className="text-2xl">🇨🇴</span>
