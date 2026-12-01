@@ -7,7 +7,7 @@ const consultoria = [
   {
     icon: "🏛️",
     title: "Consultoría ERP — El proceso primero",
-    body: "Más de 17 años de experiencia SAP nos dieron dominio profundo de los procesos del sector público. Hoy implementamos Odoo, SAP u otros ERP con el mismo rigor: la tecnología cambia, el conocimiento del proceso es nuestro diferencial.",
+    body: "Más de 17 años de experiencia SAP nos dieron dominio profundo de los procesos del sector público. Hoy, como Partner Oficial de Odoo, implementamos Odoo, SAP u otros ERP con el mismo rigor: la tecnología cambia, el conocimiento del proceso es nuestro diferencial.",
     tags: ["Odoo 17", "SAP", "Gestión presupuestal", "Sector público"],
     img: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
   },

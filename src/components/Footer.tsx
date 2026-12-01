@@ -32,8 +32,13 @@ export default function Footer() {
               Consultoría y Sistemas S.A.S. — Transformando organizaciones colombianas con Odoo, SAP e Inteligencia Artificial desde 2008.
             </p>
             <p className="text-[#E8401C] font-bold text-lg mb-6">¡Conectando Juntos!</p>
+            <div className="bg-white rounded-xl px-4 py-2.5 inline-flex items-center gap-3 mb-4">
+              <Image src="/odoo-logo.png" alt="Odoo" width={621} height={196} className="h-7 w-auto" />
+              <span className="w-px h-5 bg-gray-300" />
+              <span className="text-[#714B67] text-xs font-extrabold uppercase tracking-widest">Partner Oficial</span>
+            </div>
             <div className="flex flex-wrap gap-2">
-              {["Expertos SAP +17 años","Implementador Odoo","Google Cloud","Anthropic — Claude API"].map(p => (
+              {["Expertos SAP +17 años","Google Cloud","Anthropic — Claude API"].map(p => (
                 <span key={p} className="bg-white/10 text-white/70 text-xs px-3 py-1.5 rounded-full border border-white/10">{p}</span>
               ))}
             </div>

@@ -11,6 +11,7 @@ const eraSap = [
 ];
 
 const eraIA = [
+  "Partner Oficial de Odoo: bienvenida al ecosistema global de Odoo como aliado de la comunidad de innovación empresarial",
   "Odoo 17 como plataforma ERP moderna, flexible y asequible",
   "Creación de la unidad Agencia IA: productos propios en lugar de proyectos a la medida",
   "GRP Odoo, MFIP, AHP Decision Maker, FacturAP, SRI GovTech y GTTP",

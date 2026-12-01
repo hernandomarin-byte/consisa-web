@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 const kpis = [
   { value: "17+", label: "Años de experiencia" },
@@ -29,13 +30,19 @@ export default function Hero() {
             <span className="text-white/90 text-sm font-medium tracking-wide">ERP · Odoo · Agencia IA · Desde 2008</span>
           </div>
 
+          <div className={`inline-flex items-center gap-3 bg-white rounded-xl px-4 py-2.5 mb-8 shadow-lg transition-all duration-700 delay-100 ${show}`}>
+            <Image src="/odoo-logo.png" alt="Odoo" width={621} height={196} className="h-7 w-auto" />
+            <span className="w-px h-5 bg-gray-300" />
+            <span className="text-[#714B67] text-xs font-extrabold uppercase tracking-widest">Partner Oficial</span>
+          </div>
+
           <h1 className={`text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-8 transition-all duration-700 delay-100 ${show}`}>
             De la experiencia SAP a{" "}
             <span className="text-[#E8401C]">Odoo e Inteligencia Artificial</span>
           </h1>
 
           <p className={`text-lg sm:text-xl text-white/80 mb-12 max-w-2xl leading-relaxed transition-all duration-700 delay-200 ${show}`}>
-            Más de 17 años dominando los procesos del Estado colombiano. Desde 2024, productos propios con Odoo e IA Generativa creados por nuestra Agencia IA.{" "}
+            Más de 17 años dominando los procesos del Estado colombiano. Desde 2024, <strong className="text-white">Partner Oficial de Odoo</strong> y creadores de productos propios con Odoo e IA Generativa desde nuestra Agencia IA.{" "}
             <strong className="text-white">¡Conectando Juntos!</strong>
           </p>
 

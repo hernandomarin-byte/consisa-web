@@ -9,7 +9,9 @@ const clients = [
   "IMPRETIC EICE",
 ];
 
-const partners = [
+type Partner = { name: string; icon: string; logo?: string };
+const partners: Partner[] = [
+  { name: "Odoo — Partner Oficial", icon: "", logo: "/odoo-logo.png" },
   { name: "Anthropic — Claude API", icon: "🤖" },
 ];
 
@@ -56,7 +58,12 @@ export default function Clients() {
                 key={i}
                 className="flex flex-col items-center gap-3 p-5 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors duration-200"
               >
-                <span className="text-3xl">{p.icon}</span>
+                {p.logo ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={p.logo} alt="Odoo" className="h-9 w-auto" />
+                ) : (
+                  <span className="text-3xl">{p.icon}</span>
+                )}
                 <span className="text-consisa-dark font-semibold text-sm text-center">
                   {p.name}
                 </span>

@@ -4,12 +4,12 @@ import Script from "next/script";
 
 export const metadata: Metadata = {
   title: "CONSISA — Consultoría y Sistemas S.A.S. | ERP · IA · Sector Público Colombia",
-  description: "17 años transformando el sector público colombiano con SAP, Odoo e Inteligencia Artificial. Implementaciones ERP, GRP Odoo, SRI GovTech, GTTP y Agencia IA. ¡Conectando Juntos!",
-  keywords: "consultoría ERP sector público Colombia, Odoo Colombia, SAP sector público, inteligencia artificial sector público, GRP Odoo municipios, CONSISA",
+  description: "Partner Oficial de Odoo. 17 años transformando el sector público colombiano con SAP, Odoo e Inteligencia Artificial. Implementaciones ERP, GRP Odoo, SRI GovTech, GTTP y Agencia IA. ¡Conectando Juntos!",
+  keywords: "consultoría ERP sector público Colombia, Partner Oficial Odoo Colombia, Odoo Colombia, SAP sector público, inteligencia artificial sector público, GRP Odoo municipios, CONSISA",
   authors: [{ name: "CONSISA — Consultoría y Sistemas S.A.S." }],
   openGraph: {
     title: "CONSISA — ERP · IA · Sector Público Colombia",
-    description: "17 años transformando el sector público colombiano. Odoo + IA para municipios y entidades territoriales.",
+    description: "Partner Oficial de Odoo. 17 años transformando el sector público colombiano: Odoo + IA para municipios y entidades territoriales.",
     url: "https://www.consisa.biz",
     siteName: "CONSISA",
     locale: "es_CO",
