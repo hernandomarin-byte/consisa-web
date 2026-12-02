@@ -18,6 +18,13 @@ const consultoria = [
     tags: ["ERP", "CRM", "Fiducia", "Control EPC"],
     img: "https://images.unsplash.com/photo-1459865264687-595d652de67e?w=800&q=80",
   },
+  {
+    icon: "🛡️",
+    title: "ERP Continuity — Continuidad para SAP ECC 6.0 EHP8",
+    body: "Un solo servicio y un solo responsable para empresas con SAP ECC 6.0 EHP8 fuera del soporte del fabricante: mesa de ayuda N1-N3 con triage por IA, administración del SAP (Basis, base de datos y sistema operativo), mejoras evolutivas y hoja de ruta hacia S/4HANA u Odoo. Un contrato, una factura y un canal de atención, con infraestructura en un datacenter aliado Tier IV en Colombia. Servicio independiente del fabricante.",
+    tags: ["Mesa de ayuda N1-N3", "Administración SAP", "Datacenter Tier IV", "Ruta a Odoo o S/4HANA"],
+    img: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+  },
 ];
 
 const agencia = [

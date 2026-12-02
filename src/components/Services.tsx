@@ -55,6 +55,17 @@ const services = [
     iconBg: "bg-orange-50",
   },
   {
+    icon: "🛡️",
+    title: "ERP Continuity — Continuidad para SAP",
+    body: "Administración, mesa de ayuda N1-N3 y mejoras evolutivas para empresas con SAP ECC 6.0 EHP8 fuera del soporte del fabricante, con hoja de ruta hacia S/4HANA u Odoo. Un contrato, una factura y un solo responsable.",
+    badge: "🆕 Nuevo servicio",
+    badgeType: "new",
+    cta: "Solicitar diagnóstico →",
+    href: "#contacto",
+    color: "border-consisa-red",
+    iconBg: "bg-blue-50",
+  },
+  {
     icon: "🏟️",
     title: "BPO Proyectos Complejos",
     body: "Metodología de 10 módulos integrados para proyectos deportivos, inmobiliarios y de infraestructura. ERP + CRM + Fiducia + Control EPC. Referencia ejecutada: Deportivo Cali.",
