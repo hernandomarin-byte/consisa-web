@@ -25,12 +25,12 @@ export default function Hero() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-36 sm:pt-40 pb-24 w-full">
         <div className="max-w-4xl">
-          <div className={`inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 mb-8 transition-all duration-700 ${show}`}>
+          <div className={`inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 mb-8 mr-3 align-middle transition-all duration-700 ${show}`}>
             <span className="text-2xl">🇨🇴</span>
             <span className="text-white/90 text-sm font-medium tracking-wide">ERP · Odoo · Agencia IA · Desde 2008</span>
           </div>
 
-          <div className={`inline-flex items-center gap-3 bg-white rounded-xl px-4 py-2.5 mb-8 shadow-lg transition-all duration-700 delay-100 ${show}`}>
+          <div className={`inline-flex items-center gap-3 bg-white rounded-xl px-4 py-2.5 mb-8 shadow-lg align-middle transition-all duration-700 delay-100 ${show}`}>
             <Image src="/odoo-logo.png" alt="Odoo" width={621} height={196} className="h-7 w-auto" />
             <span className="w-px h-5 bg-gray-300" />
             <span className="text-[#714B67] text-xs font-extrabold uppercase tracking-widest">Partner Oficial</span>
